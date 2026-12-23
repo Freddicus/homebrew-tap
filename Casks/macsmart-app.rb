@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "macsmart-app" do
-  version "1.4.0"
-  sha256 "05910e41c98c9353cd90d1d6f643d6c856f41f6342b1f270e0a9d8799fd19b76"
+  version "1.5.0"
+  sha256 "63597f714245be8a90276884cccbea5581e3f364fb8ee593329f260a697038db"
 
   url "https://github.com/Freddicus/mac-usb-smart/releases/download/v#{version}/macsmart-app-#{version}.zip"
   name "macsmart"

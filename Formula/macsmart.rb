@@ -1,11 +1,11 @@
 class Macsmart < Formula
   desc "Read SMART health data from SATA drives in USB adapters"
   homepage "https://github.com/Freddicus/mac-usb-smart"
-  url "https://github.com/Freddicus/mac-usb-smart/releases/download/v1.1.0/macsmart-1.1.0-macos-universal.zip"
-  sha256 "ef21ffd41b6aaa2e74c2cc16237938ab6491f7d38d340a5e3b3db370ffe83e0b"
+  url "https://github.com/Freddicus/mac-usb-smart/releases/download/v1.2.0/macsmart-1.2.0-macos-universal.zip"
+  sha256 "2ce2fb1e2a887743792c5e41903c79288effce0e597212c559a3f9bff7bd6ec3"
   license "MIT"
 
-  depends_on macos: :sequoia
+  depends_on macos: :monterey
   # Only for drive-specific attribute names; everything works without it.
   depends_on "smartmontools" => :recommended
 

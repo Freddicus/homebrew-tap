@@ -7,7 +7,7 @@ brew install freddicus/tap/macsmart               # the command
 
 | Name | What it does |
 |---|---|
-| [`macsmart-app`](https://github.com/Freddicus/mac-usb-smart) (cask) | The Mac app: SMART health of SATA drives in USB adapters, and the drive's own self-tests. Needs macOS 13 or later. |
+| [`macsmart-app`](https://github.com/Freddicus/mac-usb-smart) (cask) | The Mac app: SMART health of SATA drives in USB adapters, the drive's own self-tests, and a read check for flash drives and memory cards. Needs macOS 13 or later. |
 | [`macsmart`](https://github.com/Freddicus/mac-usb-smart) (formula) | The same for the Terminal. Needs macOS 12 or later. |
 
 They don't need each other: install either one, or both.

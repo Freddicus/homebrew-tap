@@ -1,16 +1,21 @@
 # Freddicus Homebrew tap
 
 ```sh
-brew install freddicus/tap/macsmart
+brew install --cask freddicus/tap/macsmart-app    # the Mac app
+brew install freddicus/tap/macsmart               # the command
 ```
 
-| Formula | What it does |
+| Name | What it does |
 |---|---|
-| [`macsmart`](https://github.com/Freddicus/mac-usb-smart) | Reads SMART health data from SATA drives in USB adapters, and runs the drive's own self-tests. Needs macOS 12 or later. |
+| [`macsmart-app`](https://github.com/Freddicus/mac-usb-smart) (cask) | The Mac app: SMART health of SATA drives in USB adapters, and the drive's own self-tests. Needs macOS 13 or later. |
+| [`macsmart`](https://github.com/Freddicus/mac-usb-smart) (formula) | The same for the Terminal. Needs macOS 12 or later. |
 
-- **What gets installed:** the release binary from GitHub, signed and notarized by Freddicus Game Studios, LLC. Homebrew checks its SHA-256.
-- **smartmontools** is installed too, for drive-specific attribute names. To skip it, add `--without-smartmontools`; everything else works the same.
-- **Trust:** installing by the full name, as above, tells Homebrew to trust that one formula, not the whole tap.
-- **To update:** `brew update && brew upgrade macsmart`
+They don't need each other: install either one, or both.
 
-Problems with `macsmart` itself go to [its own repository](https://github.com/Freddicus/mac-usb-smart/issues).
+- **What gets installed:** the release files from GitHub, signed and notarized by Freddicus Game Studios, LLC. Homebrew checks their SHA-256.
+- **smartmontools** gives drive-specific attribute names. The command installs it too; to skip it, add `--without-smartmontools`. For the app it's optional: `brew install smartmontools`. Everything else works the same without it.
+- **Trust:** installing by the full name, as above, tells Homebrew to trust that one item, not the whole tap.
+- **To update:** `brew update`, then `brew upgrade macsmart` or `brew upgrade --cask macsmart-app`
+- **To remove the app:** `brew uninstall --cask macsmart-app`. That also turns off its helper. Your saved reports stay in `~/Library/Application Support/macsmart`.
+
+Problems with macsmart itself go to [its own repository](https://github.com/Freddicus/mac-usb-smart/issues).

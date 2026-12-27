@@ -1,8 +1,8 @@
 class Macsmart < Formula
   desc "Read SMART health data from SATA drives in USB adapters"
   homepage "https://github.com/Freddicus/mac-usb-smart"
-  url "https://github.com/Freddicus/mac-usb-smart/releases/download/v1.5.0/macsmart-1.5.0-macos-universal.zip"
-  sha256 "cc3ebaeeca606f4fd703f457d12a8d9fff9bfe9c39a7954bbc1db6a13a8de92e"
+  url "https://github.com/Freddicus/mac-usb-smart/releases/download/v1.6.0/macsmart-1.6.0-macos-universal.zip"
+  sha256 "5723a02dbd21b79f07cad5962e1362f76ce2b6ae9188b89a1f5003ad49d1bcf6"
   license "MIT"
 
   depends_on macos: :monterey

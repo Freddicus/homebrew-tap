@@ -1,5 +1,5 @@
 class Macsmart < Formula
-  desc "Read SMART health data from SATA drives in USB adapters"
+  desc "Check drives, flash drives and memory cards, and rescue files from them"
   homepage "https://github.com/Freddicus/mac-usb-smart"
   url "https://github.com/Freddicus/mac-usb-smart/releases/download/v1.6.0/macsmart-1.6.0-macos-universal.zip"
   sha256 "5723a02dbd21b79f07cad5962e1362f76ce2b6ae9188b89a1f5003ad49d1bcf6"

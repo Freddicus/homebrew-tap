@@ -7,7 +7,7 @@ cask "macsmart-app" do
 
   url "https://github.com/Freddicus/mac-usb-smart/releases/download/v#{version}/macsmart-app-#{version}.zip"
   name "macsmart"
-  desc "Read SMART health data from SATA drives in USB adapters"
+  desc "Check drives, flash drives and memory cards, and rescue files from them"
   homepage "https://github.com/Freddicus/mac-usb-smart"
 
   livecheck do

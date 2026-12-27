@@ -1,5 +1,7 @@
 # Freddicus Homebrew tap
 
+The tools that [Freddicus Game Studios](https://freddicusgames.com) built for itself and gives away. So far that's one: macsmart.
+
 ```sh
 brew install --cask freddicus/tap/macsmart-app    # the Mac app
 brew install freddicus/tap/macsmart               # the command
@@ -7,7 +9,7 @@ brew install freddicus/tap/macsmart               # the command
 
 | Name | What it does |
 |---|---|
-| [`macsmart-app`](https://github.com/Freddicus/mac-usb-smart) (cask) | The Mac app: SMART health of SATA drives in USB adapters, the drive's own self-tests, and a read check for flash drives and memory cards. Needs macOS 13 or later. |
+| [`macsmart-app`](https://github.com/Freddicus/mac-usb-smart) (cask) | The Mac app. It looks for files on flash drives and memory cards that macOS won't open, checks that all of a device can be read, and reads the health of SATA drives in USB adapters. [What to expect of it](https://github.com/Freddicus/mac-usb-smart#before-you-count-on-it) Needs macOS 13 or later. |
 | [`macsmart`](https://github.com/Freddicus/mac-usb-smart) (formula) | The same for the Terminal. Needs macOS 12 or later. |
 
 They don't need each other: install either one, or both.

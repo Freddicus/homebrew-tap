@@ -1,8 +1,8 @@
 class Macsmart < Formula
   desc "Check drives, flash drives and memory cards, and rescue files from them"
   homepage "https://github.com/Freddicus/mac-usb-smart"
-  url "https://github.com/Freddicus/mac-usb-smart/releases/download/v1.7.0/macsmart-1.7.0-macos-universal.zip"
-  sha256 "c2cb4225c9ecab854260b295b548eee836a61d247c90fa78cc3b205ea2973c28"
+  url "https://github.com/Freddicus/mac-usb-smart/releases/download/v1.8.0/macsmart-1.8.0-macos-universal.zip"
+  sha256 "af819426c8b9892b9017b268e7ed0a214963a42946aa8f90a14ed7ebdb189c8d"
   license "MIT"
 
   depends_on macos: :monterey
